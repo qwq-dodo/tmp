@@ -1,0 +1,234 @@
+/*
+ *  CMSIS Pack Debug Access Sequence Log
+ *  File        : F:\resaproject\demo\MainProject\MainProject_Sequences_0002.log
+ *  Created     : 10:42:45 (19/03/2026)
+ *  Device      : R7FA6M5BF
+ *  PDSC File   : D:/keil/ARM/PACK/Renesas/RA_DFP/6.4.0/Renesas.RA_DFP.pdsc
+ *  Config File : F:\resaproject\demo\MainProject\DebugConfig\Target_1_R7FA6M5BF.dbgconf
+ *
+ */
+
+[10:42:45.964]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:42:45.964]  
+[10:42:45.968]  <debugvars>
+[10:42:45.968]    // Pre-defined
+[10:42:45.968]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:42:45.968]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:42:45.968]    __dp=0x00000000
+[10:42:45.968]    __ap=0x00000000
+[10:42:45.968]    __traceout=0x00000000      (Trace Disabled)
+[10:42:45.968]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:42:45.968]    __FlashAddr=0x00000000
+[10:42:45.968]    __FlashLen=0x00000000
+[10:42:45.968]    __FlashArg=0x00000000
+[10:42:45.968]    __FlashOp=0x00000000
+[10:42:45.968]    __Result=0x00000000
+[10:42:45.968]    
+[10:42:45.968]    // User-defined
+[10:42:45.972]    TRCK_value=0x00000001
+[10:42:45.972]  </debugvars>
+[10:42:45.972]  
+[10:42:45.972]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:42:45.972]    <block atomic="false" info="">
+[10:42:45.972]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:42:45.972]        // -> [trace_enabled <= 0x00000000]
+[10:42:45.972]    </block>
+[10:42:45.972]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:42:45.972]      // if-block "trace_enabled"
+[10:42:45.972]        // =>  FALSE
+[10:42:45.972]      // skip if-block "trace_enabled"
+[10:42:45.972]    </control>
+[10:42:45.972]  </sequence>
+[10:42:45.972]  
+[10:43:01.407]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:43:01.407]  
+[10:43:01.439]  <debugvars>
+[10:43:01.441]    // Pre-defined
+[10:43:01.441]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:43:01.441]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:43:01.441]    __dp=0x00000000
+[10:43:01.441]    __ap=0x00000000
+[10:43:01.441]    __traceout=0x00000000      (Trace Disabled)
+[10:43:01.441]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:43:01.441]    __FlashAddr=0x00000000
+[10:43:01.441]    __FlashLen=0x00000000
+[10:43:01.441]    __FlashArg=0x00000000
+[10:43:01.441]    __FlashOp=0x00000000
+[10:43:01.441]    __Result=0x00000000
+[10:43:01.441]    
+[10:43:01.441]    // User-defined
+[10:43:01.441]    TRCK_value=0x00000001
+[10:43:01.441]  </debugvars>
+[10:43:01.441]  
+[10:43:01.441]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:43:01.441]    <block atomic="false" info="">
+[10:43:01.441]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:43:01.441]        // -> [trace_enabled <= 0x00000000]
+[10:43:01.441]    </block>
+[10:43:01.441]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:43:01.441]      // if-block "trace_enabled"
+[10:43:01.441]        // =>  FALSE
+[10:43:01.441]      // skip if-block "trace_enabled"
+[10:43:01.441]    </control>
+[10:43:01.441]  </sequence>
+[10:43:01.441]  
+[10:44:11.222]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:44:11.222]  
+[10:44:11.248]  <debugvars>
+[10:44:11.248]    // Pre-defined
+[10:44:11.248]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:44:11.248]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:44:11.248]    __dp=0x00000000
+[10:44:11.248]    __ap=0x00000000
+[10:44:11.248]    __traceout=0x00000000      (Trace Disabled)
+[10:44:11.248]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:44:11.248]    __FlashAddr=0x00000000
+[10:44:11.248]    __FlashLen=0x00000000
+[10:44:11.248]    __FlashArg=0x00000000
+[10:44:11.254]    __FlashOp=0x00000000
+[10:44:11.254]    __Result=0x00000000
+[10:44:11.254]    
+[10:44:11.254]    // User-defined
+[10:44:11.254]    TRCK_value=0x00000001
+[10:44:11.254]  </debugvars>
+[10:44:11.254]  
+[10:44:11.254]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:44:11.254]    <block atomic="false" info="">
+[10:44:11.254]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:44:11.254]        // -> [trace_enabled <= 0x00000000]
+[10:44:11.254]    </block>
+[10:44:11.254]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:44:11.254]      // if-block "trace_enabled"
+[10:44:11.254]        // =>  FALSE
+[10:44:11.254]      // skip if-block "trace_enabled"
+[10:44:11.254]    </control>
+[10:44:11.254]  </sequence>
+[10:44:11.254]  
+[10:45:43.545]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:45:43.545]  
+[10:45:43.573]  <debugvars>
+[10:45:43.573]    // Pre-defined
+[10:45:43.573]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:45:43.573]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:45:43.573]    __dp=0x00000000
+[10:45:43.573]    __ap=0x00000000
+[10:45:43.573]    __traceout=0x00000000      (Trace Disabled)
+[10:45:43.573]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:45:43.573]    __FlashAddr=0x00000000
+[10:45:43.573]    __FlashLen=0x00000000
+[10:45:43.573]    __FlashArg=0x00000000
+[10:45:43.573]    __FlashOp=0x00000000
+[10:45:43.573]    __Result=0x00000000
+[10:45:43.573]    
+[10:45:43.573]    // User-defined
+[10:45:43.573]    TRCK_value=0x00000001
+[10:45:43.573]  </debugvars>
+[10:45:43.573]  
+[10:45:43.573]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:45:43.573]    <block atomic="false" info="">
+[10:45:43.573]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:45:43.573]        // -> [trace_enabled <= 0x00000000]
+[10:45:43.573]    </block>
+[10:45:43.573]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:45:43.573]      // if-block "trace_enabled"
+[10:45:43.573]        // =>  FALSE
+[10:45:43.573]      // skip if-block "trace_enabled"
+[10:45:43.573]    </control>
+[10:45:43.573]  </sequence>
+[10:45:43.573]  
+[10:46:29.440]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:46:29.440]  
+[10:46:29.467]  <debugvars>
+[10:46:29.467]    // Pre-defined
+[10:46:29.467]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:46:29.467]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:46:29.467]    __dp=0x00000000
+[10:46:29.467]    __ap=0x00000000
+[10:46:29.467]    __traceout=0x00000000      (Trace Disabled)
+[10:46:29.467]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:46:29.467]    __FlashAddr=0x00000000
+[10:46:29.467]    __FlashLen=0x00000000
+[10:46:29.470]    __FlashArg=0x00000000
+[10:46:29.470]    __FlashOp=0x00000000
+[10:46:29.470]    __Result=0x00000000
+[10:46:29.470]    
+[10:46:29.470]    // User-defined
+[10:46:29.470]    TRCK_value=0x00000001
+[10:46:29.470]  </debugvars>
+[10:46:29.470]  
+[10:46:29.470]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:46:29.470]    <block atomic="false" info="">
+[10:46:29.470]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:46:29.470]        // -> [trace_enabled <= 0x00000000]
+[10:46:29.470]    </block>
+[10:46:29.470]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:46:29.470]      // if-block "trace_enabled"
+[10:46:29.470]        // =>  FALSE
+[10:46:29.470]      // skip if-block "trace_enabled"
+[10:46:29.470]    </control>
+[10:46:29.470]  </sequence>
+[10:46:29.470]  
+[10:46:35.896]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:46:35.896]  
+[10:46:35.896]  <debugvars>
+[10:46:35.896]    // Pre-defined
+[10:46:35.898]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:46:35.898]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:46:35.898]    __dp=0x00000000
+[10:46:35.898]    __ap=0x00000000
+[10:46:35.898]    __traceout=0x00000000      (Trace Disabled)
+[10:46:35.898]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:46:35.898]    __FlashAddr=0x00000000
+[10:46:35.898]    __FlashLen=0x00000000
+[10:46:35.898]    __FlashArg=0x00000000
+[10:46:35.898]    __FlashOp=0x00000000
+[10:46:35.898]    __Result=0x00000000
+[10:46:35.898]    
+[10:46:35.898]    // User-defined
+[10:46:35.898]    TRCK_value=0x00000001
+[10:46:35.898]  </debugvars>
+[10:46:35.898]  
+[10:46:35.898]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:46:35.898]    <block atomic="false" info="">
+[10:46:35.898]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:46:35.898]        // -> [trace_enabled <= 0x00000000]
+[10:46:35.898]    </block>
+[10:46:35.898]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:46:35.898]      // if-block "trace_enabled"
+[10:46:35.898]        // =>  FALSE
+[10:46:35.898]      // skip if-block "trace_enabled"
+[10:46:35.901]    </control>
+[10:46:35.901]  </sequence>
+[10:46:35.901]  
+[10:48:41.995]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[10:48:41.995]  
+[10:48:41.995]  <debugvars>
+[10:48:41.995]    // Pre-defined
+[10:48:41.995]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[10:48:41.995]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[10:48:41.995]    __dp=0x00000000
+[10:48:41.995]    __ap=0x00000000
+[10:48:41.995]    __traceout=0x00000000      (Trace Disabled)
+[10:48:41.995]    __errorcontrol=0x00000000  (Skip Errors="False")
+[10:48:41.995]    __FlashAddr=0x00000000
+[10:48:41.995]    __FlashLen=0x00000000
+[10:48:41.995]    __FlashArg=0x00000000
+[10:48:41.995]    __FlashOp=0x00000000
+[10:48:41.995]    __Result=0x00000000
+[10:48:41.995]    
+[10:48:41.995]    // User-defined
+[10:48:41.995]    TRCK_value=0x00000001
+[10:48:41.995]  </debugvars>
+[10:48:41.995]  
+[10:48:41.995]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[10:48:41.995]    <block atomic="false" info="">
+[10:48:41.995]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[10:48:41.995]        // -> [trace_enabled <= 0x00000000]
+[10:48:41.995]    </block>
+[10:48:41.995]    <control if="trace_enabled" while="" timeout="0" info="">
+[10:48:41.995]      // if-block "trace_enabled"
+[10:48:41.995]        // =>  FALSE
+[10:48:41.995]      // skip if-block "trace_enabled"
+[10:48:41.995]    </control>
+[10:48:41.995]  </sequence>
+[10:48:41.995]  

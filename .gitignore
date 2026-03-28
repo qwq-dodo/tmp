@@ -1,0 +1,28 @@
+# Keil and build outputs
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.map
+*.dep
+*.build_log.htm
+*.htm
+*.lnp
+*.rpd
+*.sbd
+*.o
+*.d
+*.i
+*.ii
+*.crf
+*.lst
+*.uvguix.*
+
+# VS Code logs
+.vscode/*.log
+.vscode/*.lock
+
+# OS/editor
+.DS_Store
+Thumbs.db

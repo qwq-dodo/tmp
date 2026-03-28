@@ -1,0 +1,42 @@
+/*
+ *  CMSIS Pack Debug Access Sequence Log
+ *  File        : f:\resaproject\demo\MainProject\MainProject_Sequences_0030.log
+ *  Created     : 15:56:26 (24/03/2026)
+ *  Device      : R7FA6M5BF
+ *  PDSC File   : D:/keil/ARM/PACK/Renesas/RA_DFP/6.4.0/Renesas.RA_DFP.pdsc
+ *  Config File : f:\resaproject\demo\MainProject\DebugConfig\Target_1_R7FA6M5BF.dbgconf
+ *
+ */
+
+[15:56:26.890]  **********  Sequence "DebugDeviceUnlock"  (Context="Connect", Pname="", info="")
+[15:56:26.890]  
+[15:56:26.892]  <debugvars>
+[15:56:26.892]    // Pre-defined
+[15:56:26.892]    __protocol=0x00010002      (Protocol="SWD", SWJ-DP="True")
+[15:56:26.892]    __connection=0x00000202    (Connection Type="Flash", Reset Type="System Reset")
+[15:56:26.892]    __dp=0x00000000
+[15:56:26.892]    __ap=0x00000000
+[15:56:26.895]    __traceout=0x00000000      (Trace Disabled)
+[15:56:26.895]    __errorcontrol=0x00000000  (Skip Errors="False")
+[15:56:26.895]    __FlashAddr=0x00000000
+[15:56:26.895]    __FlashLen=0x00000000
+[15:56:26.896]    __FlashArg=0x00000000
+[15:56:26.896]    __FlashOp=0x00000000
+[15:56:26.896]    __Result=0x00000000
+[15:56:26.896]    
+[15:56:26.896]    // User-defined
+[15:56:26.896]    TRCK_value=0x00000001
+[15:56:26.896]  </debugvars>
+[15:56:26.896]  
+[15:56:26.896]  <sequence name="DebugDeviceUnlock" Pname="" disable="false" info="">
+[15:56:26.896]    <block atomic="false" info="">
+[15:56:26.896]      __var trace_enabled = ( __traceout & 0x3 ) != 0 ; // TPIU or SWO Trace Selected?
+[15:56:26.896]        // -> [trace_enabled <= 0x00000000]
+[15:56:26.898]    </block>
+[15:56:26.898]    <control if="trace_enabled" while="" timeout="0" info="">
+[15:56:26.898]      // if-block "trace_enabled"
+[15:56:26.898]        // =>  FALSE
+[15:56:26.898]      // skip if-block "trace_enabled"
+[15:56:26.898]    </control>
+[15:56:26.898]  </sequence>
+[15:56:26.898]  
